@@ -1,0 +1,18 @@
+APPLICATION UNDER TEST
+Demo URL: https://demoqa.com/login
+
+TEST SCENARIOS
+1. Verify login with valid credentials
+2. Verify login with invalid credentials
+3. Verify empty fields validation
+4. Verify logout functionality
+
+TEST CASES
+TC_01: Login with valid data -> Login successful
+TC_02: Login with invalid data -> Error message shown
+TC_03: Empty username/password -> Validation message
+
+BUG REPORT
+BUG_01: Login button works without password
+Severity: High
+Status: Open
